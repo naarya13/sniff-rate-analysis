@@ -1,0 +1,12 @@
+data/
+results/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+# MATLAB autosave / editor and OS clutter
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
