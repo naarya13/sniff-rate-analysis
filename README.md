@@ -88,7 +88,7 @@ The tests check four things against this ground truth:
 ## Origin of this code
 
 I wrote the original analyses during my postdoc at the University of Haifa
-(Shusterman Lab). This is a cleaned-up rewrite, tested on synthetic data.
+(Shusterman Lab, 2013-2015). This is a cleaned-up 2026 rewrite, tested on synthetic data.
 The method is the same. The code is new, and it fixes
 several problems in the original scripts. Among them:
 
